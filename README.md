@@ -4,7 +4,7 @@
 > **Learning**: ADHD/Dyslexia-friendly CCSP, AWS, Azure, SRE study guides below  
 
 **I build free, open-source tools to fight for the other person.**  
-My mission is to counter mass surveillance, algorithmic exploitation, and tech monopolies through **local-first AI** and **automated privacy controls**—equipping civic organizations, nonprofits, public schools, and the free press to defend their autonomy without big enterprise budgets.
+My mission is to counter mass surveillance, algorithmic exploitation, and tech monopolies through **local-first AI** and **automated privacy controls**—equipping civic organizations, nonprofits, public schools, and the free press to defend their autonomy when they dont have the big enterprise budgets.
 
 ## Engineering Principles
 
