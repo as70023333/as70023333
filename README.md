@@ -4,20 +4,35 @@
 > **Learning**: ADHD/Dyslexia-friendly CCSP, AWS, Azure, SRE study guides below  
 
 **I build free, open-source tools to fight for the other person.**  
-My mission is to counter mass surveillance, algorithmic exploitation, and tech monopolies through **local-first AI** and **automated privacy controls**—equipping civic organizations, nonprofits, public schools, and the free press to defend their autonomy when they dont have the big enterprise budgets.
+My mission is to counter mass surveillance, algorithmic exploitation, and tech monopolies through **local-first AI** and **automated privacy controls**—equipping civic organizations, nonprofits, public schools, and the free press to defend their autonomy when they dont have the big enterprise budgets.  I believe that **Artificial Intelligence and foundational technology are the intellectual property of the public, not Big Tech.** If the public funds, uses, or is impacted by a system, the public must own, control, and be able to audit it. 
 
-## Engineering Principles
+Technology must remain a transparent tool that serves the public mission, not a proprietary walled garden.
 
-1. **Local-First & Zero-Telemetry by Default**
-   Sensitive data—whether student records, donor lists, or investigative sources—stays on hardware the user controls. Compute runs locally via loopback interfaces (`127.0.0.1`), and zero usage telemetry or analytics are collected.
-2. **Privacy Through Automation, Not Configuration**
-   Under-resourced teams do not have time to tune complex security dashboards. Hardening, metadata stripping, tracker blocking, and encryption must work out of the box with zero ongoing maintenance.
-3. **Zero-Cost, Low-Resource Resilience**
-   Civic organizations and public schools run on tight budgets and aging hardware. Tools are built as lightweight, single-binary, or containerized deployments (Go, Python, Docker) that run on modest local servers or free-tier infrastructure.
-4. **Anti-Monopoly & Open Interoperability**
-   No vendor lock-in, proprietary formats, or walled gardens. Every tool relies on open standards, exports cleanly to portable formats (JSON, Markdown, SQLite), and can be forked, audited, and self-hosted independently.
-5. **Human-in-the-Loop Governance**
-   Automation and AI assist human judgment rather than replacing it. High-impact actions require explicit human approval, deterministic policy guardrails, and tamper-evident audit logs.
+##  The People’s Engineering Principles
+
+These principles guide every project, script, and framework I build or contribute to:
+
+### 1.  Local-First Data Sovereignty & Low-Extraction
+Sensitive data stays on hardware the user controls. Compute runs locally via loopback interfaces (`127.0.0.1`). 
+> **The Stance:** Low usage telemetry is collected, and **no data should is ever siphoned off to train Big Tech’s proprietary AI models.** What belongs to the people stays with the people.
+
+### 2.  Privacy Through Transparent Automation, Not Opaque AI
+Under-resourced teams do not have time to tune complex security dashboards. Hardening, metadata stripping, tracker blocking, and encryption must work out of the box with zero ongoing maintenance.
+> **The Stance:** When automation or AI is used, it must be deterministic and open-source. We reject proprietary "black box" AI that makes decisions on behalf of the public without their understanding or consent.
+
+### 3.  Zero-Cost, Low-Resource Resilience
+Civic organizations, public schools, and critical infrastructure run on tight budgets. Tools are built as lightweight, single-binary, or containerized deployments (Go, Python, Docker) that run on modest local servers.
+> **The Stance:** We refuse to pay artificial "AI tolls" or subscription rents to monopolies. Public infrastructure and security should be built on public, zero-cost foundations. 
+
+### 4.  Anti-Monopoly & Open Interoperability
+No vendor lock-in, proprietary formats, or walled gardens. Every tool relies on open standards, exports cleanly to portable formats (JSON, Markdown, SQLite), and can be forked, audited, and self-hosted independently.
+> **The Stance:** **AI and tech are the People’s IP.** Tools must be open so they can be independently audited by the communities that rely on them.
+
+### 5.  Human-in-the-Loop Governance
+Automation and AI assist human judgment rather than replacing it. High-impact actions require explicit human approval, deterministic policy guardrails, and tamper-evident audit logs. 
+> **The Stance:** AI is a tool owned by the people, not an autonomous corporate overlord. **Humans and animals are necessary; AI is just a tool.** The machine serves the public; the public does not serve the machine. Boys with toys do not determine the course of humankind.
+
+   
 ---
 
 ## 🔬 Public Showcase Labs
