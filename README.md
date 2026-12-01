@@ -1,7 +1,6 @@
 # Welcome to My Security Engineering Portfolio
 
 > **Focus**: # Civic Defense & Security Engineering
-> **Consulting**: [Blackline Security Advisory](#) *(coming soon)*  
 > **Learning**: ADHD/Dyslexia-friendly CCSP, AWS, Azure, SRE study guides below  
 
 **I build free, open-source tools to fight for the other person.**  
