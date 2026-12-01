@@ -35,7 +35,7 @@ Automation and AI assist human judgment rather than replacing it. High-impact ac
    
 ---
 
-## 🔬 Public Showcase Labs
+## Public Showcase Labs
 
 Quick links to my primary open-source reference architectures:
 
@@ -56,34 +56,7 @@ Quick links to my primary open-source reference architectures:
   * **Key Tools:** GMulti-Cloud (AWS + GCP):  AWS ECS, CloudFront, Aurora Serverless alongside GCP Cloud Functions.
                    IaC & Frameworks: Built with Terraform, Node.js, GraphQL, SQL, and PostgreSQL/MongoDB.
                    CDN Observability: Showcases caching, proxy routing, latency optimization, and monitoring.
----
 
-## Need Plug-and-Play Production Bundles?
-
-I package **full-stack, production-tested** security templates and compliance tools for startups, non-profits, and small teams:
-
-**[Visit My Digital Storefront](https://gumroad.com)**
-
-*  **Turnkey DevSecOps Security Gate ($29–$49)**
-  * Pre-configured GitHub Actions `.yml` files + custom Python enforcement scripts.
-*  **Local-First AI Privacy Container ($39–$79)**
-  * Docker setup wrapping Ollama/Llama with automated PII sanitization proxies.
-*  **SMB Incident Response & Remediation Pack ($79–$149)**
-  * Automated session revokers, network isolation scripts, and triage runbooks.
-*  **Cloud Security IaC Starter Kit ($149–$299)**
-  * Hardened Terraform templates with embedded Checkov/Semgrep rules for fast compliance.
-
----
-
-##  Community & Sustainable Civic Tech
-
-My open-source research is sustained through **public interest grants**, **sponsorships**, and **security consulting**:
-
-*  **[Support on GitHub Sponsors](https://github.com/sponsors)**
-  * Fund ongoing development of open-source counter-surveillance tools.
-*  **SMB Security Consulting**
-  * vCISO retainers, automated cloud audits, and DevSecOps engineering.
-*  **Hands-On Workshops**
   * Sliding-scale technical workshops with **free access** for displaced tech workers and underrepresented developers.
 
 ---
@@ -97,7 +70,7 @@ My open-source research is sustained through **public interest grants**, **spons
 ---
 
 ##  **Connect & Collaborate:** [Link to Portfolio / Substack / Contact]
-## ♿ Accessibility Commitment ( why the emojes 
+## ♿ Accessibility Commitment 
 ## All study materials and documentation follow neurodivergent-friendly practices:
 *  Chunked content — Sections under 300 words, clear headings
 *  Plain language first — Technical terms defined on first use
