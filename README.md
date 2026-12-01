@@ -4,12 +4,21 @@
 > **Consulting**: [Blackline Security Advisory](#) *(coming soon)*  
 > **Learning**: ADHD/Dyslexia-friendly CCSP, AWS, Azure, SRE study guides below  
 
-> **Building open-source, local-first security automation to protect everyday people, underrepresented communities, and small businesses.**
+**I build free, open-source tools to fight for the other person.**  
+My mission is to counter mass surveillance, algorithmic exploitation, and tech monopolies through **local-first AI** and **automated privacy controls**—equipping civic organizations, nonprofits, public schools, and the free press to defend their autonomy without big enterprise budgets.
 
-I am an **Indigenous** Security Engineer and DevSecOps practitioner. 
+## Engineering Principles
 
-My mission is **countering mass surveillance**, algorithmic exploitation, and tech monopolies through **free open-source tools**, **local-first AI**, and **automated privacy controls**.
-
+1. **Local-First & Zero-Telemetry by Default**
+   Sensitive data—whether student records, donor lists, or investigative sources—stays on hardware the user controls. Compute runs locally via loopback interfaces (`127.0.0.1`), and zero usage telemetry or analytics are collected.
+2. **Privacy Through Automation, Not Configuration**
+   Under-resourced teams do not have time to tune complex security dashboards. Hardening, metadata stripping, tracker blocking, and encryption must work out of the box with zero ongoing maintenance.
+3. **Zero-Cost, Low-Resource Resilience**
+   Civic organizations and public schools run on tight budgets and aging hardware. Tools are built as lightweight, single-binary, or containerized deployments (Go, Python, Docker) that run on modest local servers or free-tier infrastructure.
+4. **Anti-Monopoly & Open Interoperability**
+   No vendor lock-in, proprietary formats, or walled gardens. Every tool relies on open standards, exports cleanly to portable formats (JSON, Markdown, SQLite), and can be forked, audited, and self-hosted independently.
+5. **Human-in-the-Loop Governance**
+   Automation and AI assist human judgment rather than replacing it. High-impact actions require explicit human approval, deterministic policy guardrails, and tamper-evident audit logs.
 ---
 
 ## 🔬 Public Showcase Labs
