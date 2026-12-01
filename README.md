@@ -39,6 +39,9 @@ Automation and AI assist human judgment rather than replacing it. High-impact ac
 
 Quick links to my primary open-source reference architectures:
 
+* **[maritime-nmea-detector](https://github.com/as70023333/maritime-nmea-detector)**
+  * **Focus:** Automated detection of GPS/AIS spoofing and data corruption in maritime OT networks.
+  * **Key Tools:** Python NMEA 0183 checksum validation, log parsing, and legacy protocol security.
 
 * **[visual-purdue-model-ot](https://github.com/as70023333/visual-purdue-model-ot)**
   * **Focus:** Making dense OT security concepts visual and accessible, emphasizing IEC 62443 L3/L4 network segmentation.
