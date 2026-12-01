@@ -47,6 +47,15 @@ Quick links to my primary open-source reference architectures:
 * **[security-automation-lab](https://github.com/as70023333/security-automation-lab#%EF%B8%8F-modern-security-automation-lab)**
   * **Focus:** Real-time threat detection, incident triage, and automated containment.
   * **Key Tools:** GitHub audit log detectors, Okta session revokers, and local media privacy scrubbers.
+ 
+*  **[SRE Multi-Cloud Streaming Delivery & Resilience Platform](https://github.com/as70023333/multicloud-streaming-iac#multi-cloud-streaming-delivery--resilience-platform-multicloud-streaming-iac)**
+  * **Focus:** AWS/GCP Multi-Cloud Footprint, Container Orchestration, CDN Observability, IaC & Serverless DBs
+  * **Key Tools:** GMulti-Cloud (AWS + GCP):  AWS ECS, CloudFront, Aurora Serverless alongside GCP Cloud Functions.
+                   IaC & Frameworks: Built with Terraform, Node.js, GraphQL, SQL, and PostgreSQL/MongoDB.
+                   CDN Observability: Showcases caching, proxy routing, latency optimization, and monitoring.
+
+
+Under Construction
 
 *  **[devops-infrastructure-lab](./as70023333/devops-infrastructure-lab)**
   * **Focus:** Cloud Infrastructure-as-Code (IaC) and local-first AI setups.
@@ -55,12 +64,6 @@ Quick links to my primary open-source reference architectures:
 * **[devsecops-pipeline-lab](./as70023333/devsecops-pipeline-lab)**
   * **Focus:** Security automation inside modern CI/CD delivery pipelines.
   * **Key Tools:** GitHub Actions SAST gates (Semgrep), dependency checks, Checkov IaC linting, and OWASP ZAP scanners.
- 
-*  **[SRE Multi-Cloud Streaming Delivery & Resilience Platform](https://github.com/as70023333/multicloud-streaming-iac#multi-cloud-streaming-delivery--resilience-platform-multicloud-streaming-iac)**
-  * **Focus:** AWS/GCP Multi-Cloud Footprint, Container Orchestration, CDN Observability, IaC & Serverless DBs
-  * **Key Tools:** GMulti-Cloud (AWS + GCP):  AWS ECS, CloudFront, Aurora Serverless alongside GCP Cloud Functions.
-                   IaC & Frameworks: Built with Terraform, Node.js, GraphQL, SQL, and PostgreSQL/MongoDB.
-                   CDN Observability: Showcases caching, proxy routing, latency optimization, and monitoring.
 
   * Sliding-scale technical workshops with **free access** for displaced tech workers and underrepresented developers.
 
