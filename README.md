@@ -39,6 +39,11 @@ Automation and AI assist human judgment rather than replacing it. High-impact ac
 
 Quick links to my primary open-source reference architectures:
 
+
+* **[visual-purdue-model-ot](https://github.com/as70023333/visual-purdue-model-ot)**
+  * **Focus:** Making dense OT security concepts visual and accessible, emphasizing IEC 62443 L3/L4 network segmentation.
+  * **Key Tools:** Native GitHub Mermaid.js diagrams, Markdown, and Python asset classification.
+
 * **[security-automation-lab](https://github.com/as70023333/security-automation-lab#%EF%B8%8F-modern-security-automation-lab)**
   * **Focus:** Real-time threat detection, incident triage, and automated containment.
   * **Key Tools:** GitHub audit log detectors, Okta session revokers, and local media privacy scrubbers.
