@@ -6,7 +6,7 @@
 **I build free, open-source tools to fight for the other person.**  
 My mission is to counter mass surveillance, algorithmic exploitation, and tech monopolies through **local-first AI** and **automated privacy controls**—equipping civic organizations, nonprofits, public schools, and the free press to defend their autonomy when they dont have the big enterprise budgets.  I believe that **Artificial Intelligence and foundational technology are the intellectual property of the public, not Big Tech.** If the public funds, uses, or is impacted by a system, the public must own, control, and be able to audit it. 
 
-Technology must remain a transparent tool that serves the public mission, not a proprietary walled garden.
+I believe emerging technologies, especially AI, must be built 'for the people.' Too often, the tech industry treats foundational innovations purely as vehicles for rapid monetization, ignoring the downstream societal ramifications. As a security professional, I advocate for human-centric design, ethical guardrails, and responsible stewardship of the technology we create. We build it, so we own the consequences.Technology must remain a transparent tool that serves the public mission, not a proprietary walled garden.
 
 ##  The People’s Engineering Principles
 
