@@ -8,7 +8,7 @@ My mission is to counter mass surveillance, algorithmic exploitation, and tech m
 
 I believe emerging technologies, especially AI, must be built 'for the people.' Too often, the tech industry treats foundational innovations purely as vehicles for rapid monetization, ignoring the downstream societal ramifications. As a security professional, I advocate for human-centric design, ethical guardrails, and responsible stewardship of the technology we create. We build it, so we own the consequences.Technology must remain a transparent tool that serves the public mission, not a proprietary walled garden.
 
-##  The People’s Engineering Principles
+##  Engineering Principles
 
 These principles guide every project, script, and framework I build or contribute to:
 
@@ -38,6 +38,10 @@ Automation and AI assist human judgment rather than replacing it. High-impact ac
 ## Public Showcase Labs
 
 Quick links to my primary open-source reference architectures:
+
+azure-paas-secure-baseline-bicep
+Focus: Secure-by-default Azure Bicep modules for mission-critical PaaS (APIM, Cosmos DB, Key Vault) paired with an Azure DevOps pipeline that enforces security guardrails via PSRule before deployment.
+Key Tools: Azure Bicep, Azure DevOps YAML, PSRule for Azure, Microsoft Sentinel diagnostics, and NIST 800-53/CIS control mapping.
 
 * **[maritime-nmea-detector](https://github.com/as70023333/maritime-nmea-detector)**
   * **Focus:** Automated detection of GPS/AIS spoofing and data corruption in maritime OT networks.
