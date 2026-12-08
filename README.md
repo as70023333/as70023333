@@ -3,36 +3,7 @@
 > **Focus**: # Civic Defense & Security Engineering
 > **Learning**: ADHD/Dyslexia-friendly CCSP, AWS, Azure, SRE study guides below  
 
-**I build tools mainly for other 99%.**  
-My mission is to counter mass surveillance, algorithmic exploitation, and tech monopolies —I want to equipping civic organizations, nonprofits, public schools, and the free press to defend their autonomy when they don't have the big enterprise budgets or the knowledge.  I believe that **Artificial Intelligence and foundational technology are the intellectual property of the public, not Big Tech.** If the public funds, uses, or is impacted by a system, the public must own, control, and be able to audit it - when ever it wants. 
 
-I believe emerging technologies, especially AI, must be built 'for the people.' Too often, the tech industry treats foundational innovations purely as vehicles for rapid monetization, ignoring the downstream societal ramifications. As a security professional, I advocate for human-centric design, ethical guardrails, and responsible stewardship of the technology we create. We build it, so we own the consequences. Technology must remain a transparent tool that serves the public mission, not a proprietary walled garden.
-
-##  Engineering Principles
-
-These principles guide every project, script, and framework I build or contribute to:
-
-### 1.  Data Sovereignty & Low-Extraction
-Sensitive data stays with user control. Compute runs locally via loopback interfaces (`127.0.0.1`). 
-> **The Stance:** Low usage telemetry is collected  - some compliance is necessary for safety but that is it, and **no data should is ever siphoned off for sale or to train Big Tech’s proprietary AI models.** What belongs to the people stays with the people.
-
-### 2.  Privacy Through Transparent Automation, Not Opaque AI
-Under-resourced teams do not have time to tune complex security dashboards. Hardening, metadata stripping, tracker blocking, and encryption must work out of the box with zero ongoing maintenance.
-> **The Stance:** When automation or AI is used, it must be deterministic and open-source. We reject proprietary "black box" AI that makes decisions on behalf of the public without their understanding or consent.
-
-### 3.  Zero-Cost, Low-Resource Resilience
-Civic organizations, public schools, and critical infrastructure run on tight budgets. Tools are built as lightweight, single-binary, or containerized deployments (Go, Python, Docker) that run on modest local servers.
-> **The Stance:** We refuse to pay artificial "AI tolls" or subscription rents to monopolies. Public infrastructure and security should be built on public, zero-cost foundations. 
-
-### 4.  Anti-Monopoly & Open Interoperability
-No vendor lock-in, proprietary formats, or walled gardens. Every tool relies on open standards, exports cleanly to portable formats (JSON, Markdown, SQLite), and can be forked, audited, and self-hosted independently.
-> **The Stance:** **AI and tech are the People’s IP.** Tools must be open so they can be independently audited by the communities that rely on them.
-
-### 5.  Human-in-the-Loop Governance
-Automation and AI assist human judgment rather than replacing it. High-impact actions require explicit human approval, deterministic policy guardrails, and tamper-evident audit logs. 
-> **The Stance:** AI is a tool owned by the people, not an autonomous corporate overlord.  It runs on IP from our very own minds. **Humans, animals, and our ecosystems are necessary and living entities; AI is not. AI is just a tool.** The machine serves the public; the public does not serve the machine. 
- 
----
 
 ## Public Showcase Labs
 
