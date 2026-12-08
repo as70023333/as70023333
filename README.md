@@ -38,7 +38,7 @@ Automation and AI assist human judgment rather than replacing it. High-impact ac
 
 Quick links to my primary open-source reference architectures:
 
-* **[azure-paas-secure-baseline-bicep](https://github.com/as70023333/maritime-nmea-detector)**
+* **[azure-paas-secure-baseline-bicep](https://github.com/as70023333/azure-paas-secure-baseline-bicep#azure-paas-secure-baseline--bicep-guardrail-pipeline)**
   * **Focus:** Secure-by-default Azure Bicep modules for mission-critical PaaS (APIM, Cosmos DB, Key Vault) paired with an Azure DevOps pipeline that enforces security guardrails via PSRule before deployment.
   * **Key Tools:** Azure Bicep, Azure DevOps YAML, PSRule for Azure, Microsoft Sentinel diagnostics, and NIST 800-53/CIS control mapping.
 
